@@ -1,4 +1,6 @@
-## film and tv
+# Film and TV
+
+## Introduction
 
 I love watching movies, and I love watching TV shows
 

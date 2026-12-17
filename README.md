@@ -94,3 +94,4 @@ My favorite movies include:
 49. Remember the Titans (2000)
 50. Friday Night Lights (2004)
 51. Field of Dreams (1989)
+52. Contact (1997)
